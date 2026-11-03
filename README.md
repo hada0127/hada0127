@@ -56,6 +56,11 @@ Chrome 내장 번역기(기기 내 처리) 사용, 페이지 내용 외부 전�
 - Chrome 웹 스토어 : https://chromewebstore.google.com/detail/dchebakphhaeinoogimpjaledljpgbah
 - Git : https://github.com/hada0127/translate-switch
 
+## Insta Pick
+인스타그램 사진·영상·릴스를 개별 또는 게시물 단위로 저장하는 Chrome 확장 프로그램
+- Chrome 웹 스토어 : https://chromewebstore.google.com/detail/eccbhihhmghhdfcjjcfmjceombbfmhbd
+- Git : https://github.com/hada0127/instagram-media-downloader
+
 ## sadmin - 스벨트 어드민 UI 템플릿 
 - https://sadmin.tarucy.net
 - Git : https://github.com/hada0127/sadmin
