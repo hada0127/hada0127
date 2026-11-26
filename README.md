@@ -61,6 +61,13 @@ Chrome 내장 번역기(기기 내 처리) 사용, 페이지 내용 외부 전�
 - Chrome 웹 스토어 : https://chromewebstore.google.com/detail/eccbhihhmghhdfcjjcfmjceombbfmhbd
 - Git : https://github.com/hada0127/instagram-media-downloader
 
+## 당근톡
+당근 모임 채팅(chat.daangn.com)을 작은 팝업 창으로 띄우는 Chrome 확장 프로그램 (당근마켓 비공식)
+스킨: 기본 · 카톡 라이트/다크 · 엑셀 · 클로드 · 지피티 / 이미지 붙여넣기 전송, 스크롤 위치 유지
+정보 수집·외부 전송 없음, 설정은 내 브라우저에만 저장
+- Chrome 웹 스토어 : https://chromewebstore.google.com/detail/fdfmfejlmldbfkdhgohlilgpefalklep
+- Git : https://github.com/hada0127/danggn-talk
+
 ## sadmin - 스벨트 어드민 UI 템플릿 
 - https://sadmin.tarucy.net
 - Git : https://github.com/hada0127/sadmin
