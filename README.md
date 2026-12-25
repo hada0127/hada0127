@@ -29,10 +29,45 @@ Claude Code를 Telegram에서 실행할 수 있는 npx 스크립트
 - Git : https://github.com/hada0127/muramasa-kor
 - Download : https://github.com/hada0127/muramasa-kor/releases
 
+## 게임보이 워즈 어드밴스 1+2 GBA판 한글화
+1편·2편 대사·메뉴·그림 글자 한글화, 한글 이름 입력. 패치(xdelta)만 배포, ROM 미포함
+- Git : https://github.com/hada0127/aw-kor
+- Download : https://github.com/hada0127/aw-kor/releases/tag/v2026-11-14
+
 ## 검용전설 야이바 게임기어판 한글화
 대사 225개 전부 + 타이틀·지도·스태프롤 등 그림 글자까지 한글화. 패치(xdelta·BPS)만 배포, ROM 미포함
 - Git : https://github.com/hada0127/yaiba-gg-kor
 - Download : https://github.com/hada0127/yaiba-gg-kor/releases/tag/v1.0
+
+## 성야물어 PC엔진판 한글화
+대사·메뉴·전투 메시지·엔딩 크레딧 한글화, 한글 이름 입력. 패치(xdelta)만 배포, 게임 이미지 미포함
+- Git : https://github.com/hada0127/seiya-monogatari-kor
+- Download : https://github.com/hada0127/seiya-monogatari-kor/releases/tag/v2026-12-14
+
+## GS 미카미 PC엔진판 한글화
+대사·화면 문자 한글화, 음성만 나오던 장면에 한국어 자막 추가. 패치(xdelta)만 배포, 게임 이미지 미포함
+- Git : https://github.com/hada0127/gs-mikami-kor
+- Download : https://github.com/hada0127/gs-mikami-kor/releases/tag/v2026-12-17
+
+## 드래곤하프 PC엔진판 한글화
+대사·메뉴·그림 글자 한글화, 음성 인트로 자막 추가. 패치만 배포, 게임 이미지 미포함
+- Git : https://github.com/hada0127/dragon-half-kor
+- Download : https://github.com/hada0127/dragon-half-kor/releases/tag/v1.4.2
+
+## 파이터즈 메가믹스 세가 새턴판 한글화·개조
+메뉴·캐릭터 이름 한글화, 전 캐릭터 해금, 일시정지 메뉴에 기술표 추가. 패치(xdelta)만 배포, 게임 이미지 미포함
+- Git : https://github.com/hada0127/fighters-megamix-kr
+- Download : https://github.com/hada0127/fighters-megamix-kr/releases/tag/v1.0.0
+
+## 아웃런 2006 PSP판 HD 텍스처
+PPSSPP용 고해상도 텍스처 팩 제작 도구. 게임 데이터·완성 팩 미포함, 본인 게임으로 직접 제작
+- Git : https://github.com/hada0127/outrun2006-psp-hd-textures
+- Download : https://github.com/hada0127/outrun2006-psp-hd-textures/releases/tag/v1.0.0
+
+## 릿지 레이서 2 PSP판 HD 텍스처
+PPSSPP용 고해상도 텍스처 팩 제작 도구. 게임 데이터·완성 팩 미포함, 본인 게임으로 직접 제작
+- Git : https://github.com/hada0127/ridgeracer2-psp-hd-textures
+- Download : https://github.com/hada0127/ridgeracer2-psp-hd-textures/releases/tag/v1.0.0
 
 ## Spectrum Survive
 html5, vanilla js 게임
