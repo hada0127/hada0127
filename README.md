@@ -42,7 +42,7 @@ Claude Code를 Telegram에서 실행할 수 있는 npx 스크립트
 ## 성야물어 PC엔진판 한글화
 대사·메뉴·전투 메시지·엔딩 크레딧 한글화, 한글 이름 입력. 패치(xdelta)만 배포, 게임 이미지 미포함
 - Git : https://github.com/hada0127/seiya-monogatari-kor
-- Download : https://github.com/hada0127/seiya-monogatari-kor/releases/tag/v2026-12-25
+- Download : https://github.com/hada0127/seiya-monogatari-kor/releases/tag/v2026-12-25-2
 
 ## GS 미카미 PC엔진판 한글화
 대사·화면 문자 한글화, 음성만 나오던 장면에 한국어 자막 추가. 패치(xdelta)만 배포, 게임 이미지 미포함
